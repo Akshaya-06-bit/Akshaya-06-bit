@@ -29,10 +29,10 @@ Java, JavaScript, C, HTML, CSS
 Node.js, Express.js  
 
 **Database:**  
-MongoDB  
+MongoDB,PsogreSQL,Redis
 
 **Tools:**  
-Git, GitHub, VS Code
+Git, GitHub, VS Code , Docker
 
 ---
 
